@@ -143,6 +143,7 @@ CC BY / CC BY-SA 자료는 각 라이선스 조건에 따라 저작자·출처·
 | 멀쩡해 보였는데 위험했던 사람들 | [facts/rc_special_06_drowning.md](facts/rc_special_06_drowning.md) (12사건 출처 · 쓰지 않은 대목) |
 | 재채기를 억지로 참은 사람들은 어떻게 됐을까요 | [facts/rc_special_07_sneeze.md](facts/rc_special_07_sneeze.md) (10사례 출처 · 쓰지 않은 대목) |
 | 유배 간 아빠는 오늘도 읽씹당했다 | [facts/letters_pilot.md](facts/letters_pilot.md) (옛 편지 6통 원문 대목 · 쓰지 않은 대목) |
+| 8만 5천 달러 상속녀한테 좋아요를 눌렀다 | [facts/letters_02.md](facts/letters_02.md) (구혼 광고·재판 기록 5건 원문 대목 · 쓰지 않은 대목) |
 
 ## 출처 플랫폼
 
