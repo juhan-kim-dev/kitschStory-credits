@@ -93,6 +93,7 @@ CC BY / CC BY-SA 자료는 각 라이선스 조건에 따라 저작자·출처·
 | 재채기를 억지로 참은 사람들은 어떻게 됐을까요 | [credits/rc_special_07_sneeze.md](credits/rc_special_07_sneeze.md) | 실사 20건 (표시 의무 CC BY·CC BY-SA 20건) |
 | 사기꾼만 다니는 회사의 실적 보고서를 입수했습니다 | [credits/scam_report.md](credits/scam_report.md) | 옛 자료 19건 (표시 의무 CC BY-SA 1건 · PD 18건) |
 | 로또 1등이 된다면 | [credits/lotto_winner.md](credits/lotto_winner.md) | 실사 2건 (표시 의무 CC BY-SA 2건) · 나머지는 AI 재현 |
+| 냉동인간, 나도 될 수 있을까 | [credits/cryonics.md](credits/cryonics.md) | 실사 6건 (표시 의무 CC BY 1건 · CC BY-SA 1건, 나머지 CC0·퍼블릭 도메인) · 나머지는 AI 재현 |
 | 실제로 있었던 사건들 11~15편 몰아보기 | [credits/rc_compilation_03.md](credits/rc_compilation_03.md) | 361건 (표시 의무 CC BY·BY-SA 186건, 11~15편 재편집) |
 | 실제로 있었던 사건들 16~20편 몰아보기 | [credits/rc_compilation_04.md](credits/rc_compilation_04.md) | 456건 (표시 의무 CC BY·BY-SA 193건, 16~20편 재편집) |
 | 실제로 있었던 사건들 21~25편 몰아보기 | [credits/rc_compilation_05.md](credits/rc_compilation_05.md) | 561건 (표시 의무 CC BY·BY-SA 304건, 21~25편 재편집) |
@@ -148,6 +149,7 @@ CC BY / CC BY-SA 자료는 각 라이선스 조건에 따라 저작자·출처·
 | 8만 5천 달러 상속녀한테 좋아요를 눌렀다 | [facts/letters_02.md](facts/letters_02.md) (구혼 광고·재판 기록 5건 원문 대목 · 쓰지 않은 대목) |
 | 사기꾼만 다니는 회사의 실적 보고서를 입수했습니다 | [facts/scam_report.md](facts/scam_report.md) (사기꾼 여섯 명과 지원서 한 장의 원문 대목 · 쓰지 않은 대목) |
 | 로또 1등이 된다면 | [facts/lotto_winner.md](facts/lotto_winner.md) (당첨자들의 기사·수기·공식 안내·논문 출처 · 확인이 덜 된 대목) |
+| 냉동인간, 나도 될 수 있을까 | [facts/cryonics.md](facts/cryonics.md) (회사 안내·판결·기사·논문 출처 · 확인이 덜 된 대목) |
 
 ## 출처 플랫폼
 
